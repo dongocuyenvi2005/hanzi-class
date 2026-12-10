@@ -1,1 +1,4 @@
-window.HANZI_CONFIG = {url:'https://YOUR_PROJECT.supabase.co', key:'YOUR_PUBLISHABLE_KEY'};
+window.HANZI_CONFIG = {
+    url: 'https://szjlglfofuqpapoqapmw.supabase.co',
+    key: 'sb_publishable_d4JMfmjwljRDcEwQcucGdA_ZvHJH2Gt'
+};
